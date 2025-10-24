@@ -1,0 +1,28 @@
+
+[ 
+  {
+    "InclusiveMinValue": "0",
+    "InclusiveMaxValue": "12449",
+    "Percentage": "19"
+  },
+  {
+    "InclusiveMinValue": "12450",
+    "InclusiveMaxValue": "20199",
+    "Percentage": "21"
+  },
+  {
+    "InclusiveMinValue": "20200",
+    "InclusiveMaxValue": "35199",
+    "Percentage": "30"
+  },
+
+  {
+    "InclusiveMinValue": "35200",
+    "InclusiveMaxValue": "59999",
+    "Percentage": "37"
+  },
+  {
+    "InclusiveMinValue": "60000",
+    "Percentage": "3"
+  }
+]
